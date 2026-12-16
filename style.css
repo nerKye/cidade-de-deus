@@ -90,7 +90,7 @@ ol {
     padding: 96px 0 72px;
     color: var(--areia);
     background:
-        linear-gradient(0deg, rgba(20, 18, 16, 0.95) 0%, rgba(20, 18, 16, 0.4) 60%, rgba(217, 98, 43, 0.35) 100%),
+        linear-gradient(90deg, rgba(20, 18, 16, 0.95) 0%, rgba(20, 18, 16, 0.75) 50%, rgba(20, 18, 16, 0.3) 100%),
         url('https://images.unsplash.com/photo-1718927102653-7a52a8f15e10?w=1800&h=1100&fit=crop') center / cover;
 }
 
