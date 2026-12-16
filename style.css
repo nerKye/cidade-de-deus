@@ -1,0 +1,374 @@
+:root {
+    --amarelo: #f2b705;
+    --laranja: #d9622b;
+    --preto: #141210;
+    --grafite: #221f1b;
+    --areia: #f4ead8;
+    --texto-suave: #6b6157;
+    --fonte-titulo: 'Anton', Impact, sans-serif;
+    --fonte-texto: 'Work Sans', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    color: var(--preto);
+    background-color: var(--areia);
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== Topo ===== */
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--preto);
+}
+
+.topo__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+}
+
+.topo__logo {
+    font-family: var(--fonte-titulo);
+    font-size: 24px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--amarelo);
+    text-decoration: none;
+}
+
+.topo__menu {
+    display: flex;
+    gap: 24px;
+}
+
+.topo__menu a {
+    font-weight: 600;
+    color: var(--areia);
+    text-decoration: none;
+}
+
+.topo__menu a:hover {
+    color: var(--amarelo);
+}
+
+/* ===== Hero ===== */
+.hero {
+    display: flex;
+    align-items: flex-end;
+    min-height: 88vh;
+    padding: 96px 0 72px;
+    color: var(--areia);
+    background:
+        linear-gradient(0deg, rgba(20, 18, 16, 0.95) 0%, rgba(20, 18, 16, 0.4) 60%, rgba(217, 98, 43, 0.35) 100%),
+        url('https://images.unsplash.com/photo-1718927102653-7a52a8f15e10?w=1800&h=1100&fit=crop') center / cover;
+}
+
+.hero__sobre {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amarelo);
+}
+
+.hero__titulo {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(64px, 14vw, 168px);
+    font-weight: 400;
+    line-height: 0.9;
+    text-transform: uppercase;
+    color: var(--amarelo);
+}
+
+.hero__frase {
+    max-width: 520px;
+    margin: 24px 0;
+    font-size: 20px;
+}
+
+.hero__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.hero__meta li {
+    padding: 4px 12px;
+    border: 1px solid rgba(244, 234, 216, 0.5);
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 4px;
+    background-color: var(--amarelo);
+    color: var(--preto);
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    transition: background-color 0.2s;
+}
+
+.botao:hover {
+    background-color: var(--laranja);
+}
+
+/* ===== Seções ===== */
+.secao {
+    padding: 96px 0;
+    scroll-margin-top: 64px;
+}
+
+.secao--escura {
+    background-color: var(--grafite);
+    color: var(--areia);
+}
+
+.secao--amarela {
+    background-color: var(--amarelo);
+}
+
+.secao__rotulo {
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--laranja);
+}
+
+.secao--amarela .secao__rotulo {
+    color: var(--preto);
+}
+
+.secao__titulo {
+    margin-bottom: 32px;
+    font-family: var(--fonte-titulo);
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+/* Sinopse */
+.sinopse,
+.ficha {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.sinopse p + p {
+    margin-top: 16px;
+}
+
+.sinopse > div > p:not(.secao__rotulo) {
+    font-size: 18px;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 4px;
+    filter: sepia(0.35) saturate(1.1);
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+/* Linha do tempo */
+.linha {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.linha__item {
+    padding-top: 24px;
+    border-top: 4px solid var(--amarelo);
+}
+
+.linha__ano {
+    font-family: var(--fonte-titulo);
+    font-size: 32px;
+    color: var(--amarelo);
+}
+
+.linha__item h3 {
+    margin: 4px 0 8px;
+    font-size: 20px;
+}
+
+.linha__item p {
+    color: rgba(244, 234, 216, 0.8);
+}
+
+/* Personagens */
+.personagens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.personagem {
+    padding: 28px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(20, 18, 16, 0.08);
+    transition: transform 0.2s;
+}
+
+.personagem:hover {
+    transform: translateY(-4px);
+}
+
+.personagem__inicial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    background-color: var(--preto);
+    color: var(--amarelo);
+    font-family: var(--fonte-titulo);
+    font-size: 28px;
+}
+
+.personagem h3 {
+    font-size: 22px;
+}
+
+.personagem__ator {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--laranja);
+}
+
+/* Bastidores */
+.numeros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.numero {
+    padding: 24px;
+    border: 2px solid var(--preto);
+    border-radius: 4px;
+}
+
+.numero strong {
+    display: block;
+    font-family: var(--fonte-titulo);
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.bastidores__texto {
+    max-width: 720px;
+    margin-top: 32px;
+    font-size: 18px;
+}
+
+/* Ficha técnica */
+.ficha__lista {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 12px 24px;
+}
+
+.ficha__lista dt {
+    font-weight: 700;
+}
+
+/* Rodapé */
+.rodape {
+    padding: 32px 0;
+    background-color: var(--preto);
+    color: rgba(244, 234, 216, 0.7);
+    font-size: 14px;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+    .sinopse,
+    .ficha {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .personagens {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .linha,
+    .numeros {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Celular ===== */
+@media (max-width: 600px) {
+    .topo__menu {
+        display: none; /* no celular fica só o logo; as seções seguem na rolagem */
+    }
+
+    .secao {
+        padding: 64px 0;
+    }
+
+    .personagens {
+        grid-template-columns: 1fr;
+    }
+
+    .ficha__lista {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .ficha__lista dd {
+        margin-bottom: 12px;
+    }
+}
